@@ -14,6 +14,9 @@
   ],
   "matched_variants_count": 13,
   "brands": {
+    "CHEVROLET": [
+      "SIM2K-34VR"
+    ],
     "HYUNDAI": [
       "SIM2K",
       "SIM2K-141",
@@ -29,9 +32,6 @@
       "SIM2K-260",
       "SIM2K-341",
       "SIM2K-510"
-    ],
-    "CHEVROLET": [
-      "SIM2K-34VR"
     ]
   }
 }
